@@ -3,7 +3,7 @@
 
 package:
   name: r-alakazam
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   fn: alakazam_{{ version }}.tar.gz
@@ -13,7 +13,7 @@ source:
   sha256: 0eb46130b24f2999b07becaa95d1ea9f026e6d87d512eefde27a3c814c7f402d
 
 build:
-  number: 4
+  number: 5
   rpaths:
     - lib/R/lib/
     - lib/
